@@ -1,5 +1,5 @@
 ---
-title: "Advanced Methods and Concepts in Urban Ecosystems. Spring 2025"
+title: "Advanced Concepts and Methods in Urban Ecosystems"
 collection: teaching
 type: "Graduate course"
 permalink: /teaching/2025-spring-urban-ecology
