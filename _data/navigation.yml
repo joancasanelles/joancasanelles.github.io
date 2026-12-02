@@ -29,7 +29,10 @@ main:
     url: /projects/    
 
   - title: "<i class='fas fa-chalkboard-teacher'></i> Teaching"
-    url: /teaching/    
+    url: /teaching/
+
+  - title: "<i class='fas fa-bullhorn'></i> Public engagement"
+    url: /public-engagement/
     
   - title: "<i class='fas fa-bug'></i> Field Notes"
     url: /field-notes/
