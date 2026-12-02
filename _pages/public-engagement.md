@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: "Public engagement"
+title: "PE"
 permalink: /public-engagement/
 author_profile: true
 ---

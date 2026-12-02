@@ -31,7 +31,7 @@ main:
   - title: "<i class='fas fa-chalkboard-teacher'></i> Teaching"
     url: /teaching/
 
-  - title: "<i class='fas fa-bullhorn'></i> Public engagement"
+  - title: "<i class='fas fa-bullhorn'></i> PE"
     url: /public-engagement/
     
   - title: "<i class='fas fa-bug'></i> Field Notes"
